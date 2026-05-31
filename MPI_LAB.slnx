@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MPI_LAB/MPI_LAB.vcxproj" Id="b8d38269-8bf7-4aed-8ced-8950375620fe" />
+</Solution>
